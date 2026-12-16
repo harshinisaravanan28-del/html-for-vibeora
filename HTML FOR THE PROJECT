@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vibeora - A Universe Made of Music</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>🎧 Vibeora</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#music">Explore</a>
+            <a href="#plans">Premium</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="login-btn">Login</button>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <h2>A Universe Made of Music.</h2>
+
+        <p>
+            Discover music. Explore emotions.
+            Feel every beat.
+        </p>
+
+        <button onclick="exploreMusic()">
+            Explore Music
+        </button>
+
+    </section>
+
+
+    <!-- MUSIC SECTION -->
+
+    <section class="music" id="music">
+
+        <h2>Explore Your Vibe</h2>
+
+        <p>Music for every mood and every moment.</p>
+
+        <div class="music-container">
+
+            <div class="music-card">
+                <h3>Melody Mix</h3>
+                <p>Relax and enjoy your favourite melodies.</p>
+            </div>
+
+            <div class="music-card">
+                <h3>Party Beats</h3>
+                <p>Feel the energy with amazing beats.</p>
+            </div>
+
+            <div class="music-card">
+                <h3>Love Songs</h3>
+                <p>Discover beautiful musical emotions.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PREMIUM SECTION -->
+
+    <section class="plans" id="plans">
+
+        <h2>Upgrade Your Experience</h2>
+
+        <p>
+            Enjoy unlimited music with Vibeora Premium.
+        </p>
+
+        <button onclick="goToPlans()">
+            View Plans
+        </button>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <h2>About Vibeora</h2>
+
+        <p>
+            Vibeora is a music platform created
+            to bring music and emotions together.
+            Discover your favourite sounds and
+            enjoy every moment.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Vibeora 🎧</h3>
+
+        <p>A Universe Made of Music.</p>
+
+        <p>© 2026 Vibeora. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
