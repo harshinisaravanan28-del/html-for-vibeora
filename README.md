@@ -1,2 +1,2 @@
 # html-for-vibeora
-HarshiniProject : Premium Music Subscription PlatformBrand Name: Vibeora 🎧
+HarshiniProject : Musical Instruments and Accessories Name: Vibeora 🎧
