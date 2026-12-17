@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibeora - Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="checkout">
+        <h1>VIBEORA CHECKOUT</h1>
+        <p>Complete Your Order</p>
+
+        <div class="checkout-box">
+
+            <h2>Customer Details</h2>
+
+            <form onsubmit="placeOrder(event)">
+
+                <input type="text" id="customerName"
+                    placeholder="Enter Your Name" required>
+
+                <input type="email" id="customerEmail"
+                    placeholder="Enter Your Email" required>
+
+                <input type="tel" id="customerPhone"
+                    placeholder="Enter Phone Number" required>
+
+                <textarea id="customerAddress"
+                    placeholder="Enter Your Address" required></textarea>
+
+                <h2>Order Summary</h2>
+
+                <div id="order-items">
+                    Your cart is empty!
+                </div>
+
+                <h3>Total Amount: ₹<span id="order-total">0</span></h3>
+
+                <button type="button" onclick="makePayment()">Pay Now</button>
+
+            </form>
+
+            <a href="index.html">Continue Shopping</a>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
