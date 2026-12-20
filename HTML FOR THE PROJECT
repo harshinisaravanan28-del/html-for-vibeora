@@ -66,7 +66,7 @@
         </div>
 
         <div class="product-card">
-            <img src="/D.png" alt="Drums">
+            <img src="./IMG-20261217-WA0014.jpg" alt="Drums">
             <h3>Drums</h3>
             <p>Feel the rhythm and create powerful beats.</p>
             <h4>₹26,999</h4>
@@ -74,7 +74,7 @@
         </div>
 
         <div class="product-card">
-            <img src="/F.png" alt="Flute">
+            <img src="./IMG-20261217-WA0015.jpg" alt="Flute">
             <h3>Flute</h3>
             <p>Enjoy soft and peaceful musical tones.</p>
             <h4>₹14,999</h4>
