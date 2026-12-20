@@ -42,7 +42,7 @@
     <div class="product-container">
 
         <div class="product-card">
-            <img src="/NG.png" alt="Acoustic Guitar">
+            <img src="./IMG-20261217-WA0011.jpg" alt="Acoustic Guitar">
             <h3>Acoustic Guitar</h3>
             <p>Perfect sound for every music lover.</p>
             <h4>₹19,999</h4>
@@ -50,7 +50,7 @@
         </div>
 
         <div class="product-card">
-            <img src="/EK.png" alt="Electronic Keyboard">
+            <img src="./IMG-20261217-WA0012.jpg" alt="Electronic Keyboard">
             <h3>Electronic Keyboard</h3>
             <p>Create beautiful melodies with ease.</p>
             <h4>₹18,499</h4>
@@ -58,7 +58,7 @@
         </div>
 
         <div class="product-card">
-            <img src="/V.png" alt="Violin">
+            <img src="./IMG-20261217-WA0013.jpg" alt="Violin">
             <h3>Violin</h3>
             <p>Experience the beauty of classical music.</p>
             <h4>₹20,499</h4>
